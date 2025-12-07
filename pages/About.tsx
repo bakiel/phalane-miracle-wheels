@@ -23,7 +23,7 @@ const About: React.FC = () => {
           </span>
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-heading font-bold mb-4">Our Story</h1>
           <p className="text-lg md:text-xl text-white/70 max-w-2xl mx-auto">
-            Born in Alexandra, driven by a mission to restore dignity through mobility. 100% black-owned and community focused.
+            Born from a miracle in Tembisa, driven by a mission to restore dignity through mobility. 100% black-owned and community focused.
           </p>
         </div>
       </section>
@@ -48,19 +48,19 @@ const About: React.FC = () => {
 
             {/* Content */}
             <div className="w-full lg:w-1/2">
-              <h2 className="text-3xl md:text-4xl font-heading font-bold text-pmw-navy mb-6">From Passion to Purpose</h2>
+              <h2 className="text-3xl md:text-4xl font-heading font-bold text-pmw-navy mb-6">The Miracle Man</h2>
               <div className="text-gray-600 text-lg leading-relaxed space-y-4">
                 <p>
-                  Phalane Miracle Wheels was born from a simple but powerful belief: that <strong className="text-pmw-orange">mobility is a fundamental human right</strong>.
+                  In 2009, Ntate Martin Phalane was involved in a devastating car accident that left him in a <strong className="text-pmw-orange">coma for eight months</strong>. When his family made the heartbreaking decision to switch off life support — he miraculously woke up.
                 </p>
                 <p>
-                  Our founder, Martin Phalane, witnessed the struggles of wheelchair users who had no access to affordable repair services in his community. What started as a personal mission has grown into an award-winning social enterprise.
+                  Though he lost his leg, he gained a new purpose. During rehabilitation, he experienced firsthand the struggles wheelchair users face when their equipment breaks down. In 2010, he joined T-SHAD in Tembisa, teaching himself wheelchair repair.
                 </p>
                 <p>
-                  In recognition of his exceptional work, Martin received the prestigious <span className="text-pmw-navy font-bold">1Life Life Changer Award</span>.
+                  In 2017, he founded <span className="text-pmw-navy font-bold">Phalane Miracle Wheels Repairs</span> in Tembisa. His selfless work earned him the <span className="text-pmw-navy font-bold">DStv 1Life Life Changer Award</span> in 2019.
                 </p>
                 <p>
-                  Today, we continue to expand our reach, training local youth and servicing hundreds of wheelchairs annually, ensuring no one is left behind.
+                  Today, Ntate Phalane also serves children at Ithembelihle LSEN School in Germiston, proving that the biggest change we can achieve is being selfless in order to serve others.
                 </p>
               </div>
             </div>

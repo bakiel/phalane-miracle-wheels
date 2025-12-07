@@ -194,7 +194,7 @@ const Home: React.FC = () => {
                 <div className="relative">
                   <img
                     src={ASSETS.ABOUT_PORTRAIT}
-                    alt="Martin Phalane"
+                    alt="Ntate Martin Phalane"
                     className="w-full max-w-md mx-auto rounded-2xl shadow-xl"
                   />
                   {/* Award Badge */}
@@ -215,7 +215,7 @@ const Home: React.FC = () => {
                 <span className="text-pmw-orange font-bold uppercase tracking-wider text-sm">Who We Are</span>
                 <h2 className="text-3xl md:text-4xl font-heading font-bold text-pmw-navy mt-2 mb-6">We Are A Movement.</h2>
                 <p className="text-gray-600 text-lg leading-relaxed mb-8">
-                  Founded by award-winning technician Martin Phalane, we operate under a simple principle: mobility is a human right. Based in Alexandra, we understand the community because we are the community.
+                  Founded by "The Miracle Man" Ntate Martin Phalane, we operate under a simple principle: mobility is a human right. Based in Tembisa, we understand the community because we are the community.
                 </p>
                 <Link to="/about">
                   <button className="px-8 py-3 bg-pmw-navy text-white rounded-full font-bold hover:bg-pmw-orange transition-colors">

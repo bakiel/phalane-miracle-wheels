@@ -40,24 +40,24 @@ export const SERVICES: ServiceItem[] = [
 
 export const IMPACT_STATS: Stat[] = [
   { value: 500, label: 'Wheelchairs Repaired', suffix: '+' },
-  { value: 10, label: 'Years Experience', suffix: '+' },
+  { value: 7, label: 'Years Experience', suffix: '+' },
   { value: 100, label: 'Lives Changed', suffix: '+' },
   { value: 25, label: 'Jobs Created', suffix: '+' },
 ];
 
 export const TESTIMONIALS: Testimonial[] = [
-  { id: 1, quote: "Martin and his team gave me back my independence. My wheelchair was in terrible condition... They fixed it at a price I could manage, and now I can move freely again.", author: "Happy Client", location: "Alexandra" },
-  { id: 2, quote: "The service was quick, professional, and affordable. I highly recommend Phalane Miracle Wheels to anyone who needs wheelchair repairs.", author: "Satisfied Customer", location: "Johannesburg" },
+  { id: 1, quote: "Ntate Phalane and his team gave me back my independence. My wheelchair was in terrible condition... They fixed it at a price I could manage, and now I can move freely again.", author: "Happy Client", location: "Tembisa" },
+  { id: 2, quote: "The service was quick, professional, and affordable. I highly recommend Phalane Miracle Wheels to anyone who needs wheelchair repairs.", author: "Satisfied Customer", location: "Ekurhuleni" },
   { id: 3, quote: "A beacon of hope in our community. Their dedication to dignity is inspiring.", author: "Community Leader", location: "Gauteng" },
 ];
 
 export const LEADERS: Leader[] = [
-  { name: 'Martin Phalane', role: 'CEO & Founder', bio: 'Award-winning wheelchair technician with over 10 years of experience. 1Life Life Changer Award recipient.', image: ASSETS.CEO },
-  { name: 'Ponatshego Sebola', role: 'Co-Director', bio: 'Dedicated leader and advocate for disability rights. Driving inclusive reform and social transformation.', image: ASSETS.CODIR },
+  { name: 'Ntate Martin Phalane', role: 'CEO & Founder', bio: 'Known as "The Miracle Man" - survived a coma in 2009, now an award-winning wheelchair technician. DStv 1Life Life Changer Award recipient.', image: ASSETS.CEO },
+  { name: 'Ponatshego Sebola', role: 'Co-Director', bio: 'Former UP Enactus student turned disability rights advocate. Nominated Ntate Phalane for the 1Life Award.', image: ASSETS.CODIR },
 ];
 
 export const CONTACT_INFO = {
-  address: '54 7th Avenue, Alexandra, Johannesburg, 2090',
+  address: 'Tembisa, Ekurhuleni',
   location: 'Gauteng, South Africa',
   phone1: '076 107 3898',
   phone2: '083 457 6843',

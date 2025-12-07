@@ -70,7 +70,7 @@ const Contact: React.FC = () => {
           </span>
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-heading font-bold mb-4">Contact Us</h1>
           <p className="text-lg md:text-xl text-white/70 max-w-2xl mx-auto">
-            Ready to restore your mobility? Our team in Alexandra is here to help.
+            Ready to restore your mobility? Our team in Tembisa is here to help.
           </p>
         </div>
       </section>

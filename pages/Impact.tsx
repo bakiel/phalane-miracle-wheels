@@ -38,28 +38,28 @@ const useCountUp = (end: number, duration: number = 2000, startOnView: boolean =
   return { count, ref };
 };
 
-// Timeline data
+// Timeline data - Based on verified facts
 const TIMELINE = [
-  { year: '2014', title: 'The Beginning', description: 'Martin Phalane starts repairing wheelchairs from his home in Alexandra, driven by a passion to help his community.', icon: <Heart size={20} /> },
-  { year: '2016', title: 'First Workshop', description: 'Opens the first dedicated wheelchair repair workshop, serving over 50 clients in the first year.', icon: <Wrench size={20} /> },
-  { year: '2018', title: 'Training Programme', description: 'Launches accredited training programme, empowering unemployed youth with valuable technical skills.', icon: <Users size={20} /> },
-  { year: '2020', title: '1Life Award', description: 'Martin receives the prestigious 1Life Life Changer Award for outstanding community service.', icon: <Award size={20} /> },
-  { year: '2022', title: 'Mobile Service', description: 'Introduces mobile repair unit, bringing services directly to clients across Gauteng.', icon: <MapPin size={20} /> },
-  { year: '2024', title: 'Expanding Impact', description: 'Reaches milestone of 500+ wheelchairs repaired, launches e-hailing transport service for wheelchair users.', icon: <TrendingUp size={20} /> },
+  { year: '2009', title: 'The Miracle', description: 'Ntate Phalane survives a devastating car accident after 8 months in a coma. His family switched off life support - he miraculously woke up. Lost his leg but not his spirit.', icon: <Heart size={20} /> },
+  { year: '2010', title: 'Learning the Craft', description: 'Joins T-SHAD (Tembisa Self-Help Association for the Disabled), teaching himself wheelchair repair. Also trains at Medop Close Corporation in Germiston.', icon: <Wrench size={20} /> },
+  { year: '2017', title: 'PMW Founded', description: 'Registers Phalane Miracle Wheels Repairs in Tembisa - an operation that repairs, customises and refurbishes manual wheelchairs.', icon: <Award size={20} /> },
+  { year: '2018', title: 'Enactus Partnership', description: 'Story wins hearts of UP Enactus students. Ponatshego Sebola and team provide entrepreneurial support for sustainability.', icon: <Users size={20} /> },
+  { year: '2019', title: '1Life Life Changer Award', description: 'Wins the prestigious DStv 1Life Life Changer Award at the Mzansi Viewers Choice Awards. Receives R100,000 to continue his mission.', icon: <Award size={20} /> },
+  { year: '2024', title: 'Expanding Impact', description: 'Now also works at Ithembelihle LSEN School in Germiston, repairing wheelchairs for children with disabilities. 500+ wheelchairs serviced.', icon: <TrendingUp size={20} /> },
 ];
 
 // Success stories
 const STORIES = [
   {
     name: 'Thabo M.',
-    location: 'Alexandra',
+    location: 'Tembisa',
     image: ASSETS.TESTIMONIAL,
-    story: 'After my accident, I thought my life was over. My wheelchair was broken, and I couldn\'t afford a new one. Martin not only fixed my chair but gave me hope. Now I\'m back at work, supporting my family.',
+    story: 'After my accident, I thought my life was over. My wheelchair was broken, and I couldn\'t afford a new one. Ntate Phalane not only fixed my chair but gave me hope. Now I\'m back at work, supporting my family.',
     impact: 'Returned to work after 6 months'
   },
   {
     name: 'Grace N.',
-    location: 'Sandton',
+    location: 'Germiston',
     story: 'The training programme changed my son\'s life. He went from being unemployed to having a skill that helps others. Every day he comes home proud of the work he does.',
     impact: 'Son employed as wheelchair technician'
   },
