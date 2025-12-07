@@ -111,10 +111,10 @@ const About: React.FC = () => {
             <h2 className="text-3xl md:text-4xl font-heading font-bold text-pmw-navy mt-2">Meet Our Team</h2>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto items-stretch">
             {LEADERS.map((leader, i) => (
-              <div key={i} className="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow">
-                <div className="aspect-[4/3] overflow-hidden relative">
+              <div key={i} className="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow flex flex-col h-full">
+                <div className="aspect-[4/3] overflow-hidden relative flex-shrink-0">
                   <img
                     src={leader.image}
                     alt={leader.name}
@@ -126,7 +126,7 @@ const About: React.FC = () => {
                     <span className="text-pmw-gold font-bold text-sm uppercase tracking-wider">{leader.role}</span>
                   </div>
                 </div>
-                <div className="p-6">
+                <div className="p-6 flex-grow">
                   <p className="text-gray-600">{leader.bio}</p>
                 </div>
               </div>
