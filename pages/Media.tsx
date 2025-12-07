@@ -65,8 +65,18 @@ const Media: React.FC = () => {
   return (
     <div className="pt-20 bg-gray-50 min-h-screen">
       {/* HEADER */}
-      <section className="bg-pmw-navy text-white py-16 md:py-24">
-        <div className="container mx-auto px-4 md:px-6 text-center">
+      <section className="relative bg-pmw-navy text-white py-16 md:py-24 overflow-hidden">
+        {/* Blueprint Background */}
+        <div
+          className="absolute inset-0 opacity-[0.06]"
+          style={{
+            backgroundImage: 'url(/backgrounds/blueprint-exploded.jpg)',
+            backgroundSize: 'cover',
+            backgroundPosition: 'center',
+            mixBlendMode: 'lighten'
+          }}
+        />
+        <div className="container mx-auto px-4 md:px-6 text-center relative z-10">
           <span className="inline-block py-1 px-4 rounded-full bg-white/10 text-pmw-gold font-bold text-xs uppercase tracking-wider mb-4 border border-white/10">
             Press & News
           </span>

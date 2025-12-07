@@ -109,8 +109,18 @@ const Services: React.FC = () => {
   return (
     <div className="pt-20 bg-gray-50 min-h-screen">
       {/* Header */}
-      <section className="bg-pmw-navy text-white py-16 md:py-24">
-        <div className="container mx-auto px-4 md:px-6 text-center">
+      <section className="relative bg-pmw-navy text-white py-16 md:py-24 overflow-hidden">
+        {/* Blueprint Background */}
+        <div
+          className="absolute inset-0 opacity-[0.06]"
+          style={{
+            backgroundImage: 'url(/backgrounds/blueprint-topdown.jpg)',
+            backgroundSize: 'cover',
+            backgroundPosition: 'center',
+            mixBlendMode: 'lighten'
+          }}
+        />
+        <div className="container mx-auto px-4 md:px-6 text-center relative z-10">
           <span className="inline-block py-1 px-4 rounded-full bg-white/10 text-pmw-gold font-bold text-xs uppercase tracking-wider mb-4 border border-white/10">
             What We Offer
           </span>
@@ -122,8 +132,17 @@ const Services: React.FC = () => {
       </section>
 
       {/* Services Grid */}
-      <section className="py-12 md:py-20">
-        <div className="container mx-auto px-4 md:px-6">
+      <section className="relative py-12 md:py-20 overflow-hidden">
+        {/* Blueprint Background */}
+        <div
+          className="absolute inset-0 opacity-[0.025]"
+          style={{
+            backgroundImage: 'url(/backgrounds/blueprint-profile.jpg)',
+            backgroundSize: 'cover',
+            backgroundPosition: 'center'
+          }}
+        />
+        <div className="container mx-auto px-4 md:px-6 relative z-10">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {SERVICES.map((service, i) => (
               <div key={i} className="bg-white p-6 md:p-8 rounded-2xl shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all border border-gray-100 flex flex-col">

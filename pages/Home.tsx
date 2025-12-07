@@ -31,6 +31,16 @@ const Home: React.FC = () => {
     <div className="overflow-x-hidden bg-white">
       {/* HERO SECTION */}
       <section className="relative min-h-screen bg-pmw-navy flex items-center pt-24 pb-12 md:pt-0 md:pb-0 overflow-hidden">
+        {/* Blueprint Background */}
+        <div
+          className="absolute inset-0 opacity-[0.06]"
+          style={{
+            backgroundImage: 'url(/backgrounds/blueprint-exploded.jpg)',
+            backgroundSize: 'cover',
+            backgroundPosition: 'center',
+            mixBlendMode: 'lighten'
+          }}
+        />
         {/* Background Decorations */}
         <div className="absolute top-0 right-0 w-72 md:w-[600px] h-72 md:h-[600px] bg-pmw-blue/20 rounded-full blur-[100px] pointer-events-none" />
         <div className="absolute bottom-0 left-0 w-48 md:w-[400px] h-48 md:h-[400px] bg-pmw-orange/15 rounded-full blur-[80px] pointer-events-none" />
@@ -123,8 +133,17 @@ const Home: React.FC = () => {
       </section>
 
       {/* SERVICES SECTION */}
-      <section className="py-16 md:py-24 bg-gray-50">
-        <div className="container mx-auto px-4 md:px-6">
+      <section className="relative py-16 md:py-24 bg-gray-50 overflow-hidden">
+        {/* Blueprint Background */}
+        <div
+          className="absolute inset-0 opacity-[0.03]"
+          style={{
+            backgroundImage: 'url(/backgrounds/blueprint-wheels.jpg)',
+            backgroundSize: 'cover',
+            backgroundPosition: 'center'
+          }}
+        />
+        <div className="container mx-auto px-4 md:px-6 relative z-10">
           <div className="text-center mb-12">
             <span className="text-pmw-orange font-bold uppercase tracking-wider text-sm">What We Offer</span>
             <h2 className="text-3xl md:text-4xl font-heading font-bold text-pmw-navy mt-2 mb-4">Our Services</h2>
@@ -210,8 +229,18 @@ const Home: React.FC = () => {
       </section>
 
       {/* TESTIMONIAL SECTION */}
-      <section className="py-16 md:py-24 bg-pmw-navy">
-        <div className="container mx-auto px-4 md:px-6">
+      <section className="relative py-16 md:py-24 bg-pmw-navy overflow-hidden">
+        {/* Blueprint Background */}
+        <div
+          className="absolute inset-0 opacity-[0.05]"
+          style={{
+            backgroundImage: 'url(/backgrounds/blueprint-side.jpg)',
+            backgroundSize: 'cover',
+            backgroundPosition: 'center',
+            mixBlendMode: 'lighten'
+          }}
+        />
+        <div className="container mx-auto px-4 md:px-6 relative z-10">
           <div className="max-w-3xl mx-auto text-center">
             <div className="flex justify-center mb-6">
               {[1,2,3,4,5].map(i => <Star key={i} className="text-pmw-gold fill-current mx-0.5" size={20} />)}

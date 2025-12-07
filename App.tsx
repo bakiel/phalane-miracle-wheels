@@ -5,6 +5,7 @@ import Footer from './components/layout/Footer';
 import Home from './pages/Home';
 import About from './pages/About';
 import Services from './pages/Services';
+import Impact from './pages/Impact';
 import Media from './pages/Media';
 import Contact from './pages/Contact';
 
@@ -28,7 +29,7 @@ const App: React.FC = () => {
             <Route path="/" element={<Home />} />
             <Route path="/about" element={<About />} />
             <Route path="/services" element={<Services />} />
-            <Route path="/impact" element={<Home />} /> {/* Impact is section on Home, linking there for simplicity or separate page if expanded */}
+            <Route path="/impact" element={<Impact />} />
             <Route path="/media" element={<Media />} />
             <Route path="/contact" element={<Contact />} />
           </Routes>
